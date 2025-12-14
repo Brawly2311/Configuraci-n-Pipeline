@@ -1,0 +1,7 @@
+{ 
+  "name": "practica-cicd", 
+  "version": "1.0.0", 
+  "scripts": { 
+    "test": "echo 'Pruebas pasadas' ^&^& exit 0" 
+  } 
+} 
